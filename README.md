@@ -8,6 +8,7 @@ Each model lives in its own folder under `models/`, with its `.scad` source and 
 
 | Model | Description |
 | --- | --- |
+| [circle_magnet_template](models/circle_magnet_template) | Plate with magnet recesses and engraved size labels |
 | [exhaust_adapter](models/exhaust_adapter) | Exhaust hose to fan duct adapter |
 
 ## Usage
