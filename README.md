@@ -12,6 +12,7 @@ Each model lives in its own folder under `models/`, with its `.scad` (or SolidCr
 | [exhaust_adapter](models/exhaust_adapter) | Exhaust hose to fan duct adapter |
 | [base_filler](models/base_filler) | Ring filling the gap between 65 mm and 90 mm openings |
 | [cat_door_frame](models/cat_door_frame) | Cat door frame with tunnel |
+| [g6_360_umbrella](models/g6_360_umbrella) | Rain umbrella for surface-mounted UniFi G6 Pro 360 camera |
 
 ## Usage
 
