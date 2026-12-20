@@ -8,10 +8,6 @@
 2. Print **stand.stl** (185 mm tall) and **tray.stl**. All three files are oriented for support-free printing. Try PETG, 0.2 mm layers, 4 walls and 20% infill. A denser base can add stability.
 3. Push the cradle down onto the post with the slot facing the tray. Seat the tray in its recess. Route the cord through the rear side guide with slack so it doesn't pull on the stand. Lift the handle until the thin shaft aligns with the slot before pulling forward.
 
-Edit `frother_stand.scad` to adjust the dimensions in mm. The throat should be wider than the collar but narrower than the shoulder. `peg_clearance` is per side. Export individual parts, not the assembly:
+## Revisions
 
-```sh
-for p in cradle stand tray; do
-  openscad -D "part=\"$p\"" -o "$p.stl" frother_stand.scad
-done
-```
+Use SolidCraft for all revisions and exports. Keep the legacy source as a reference. The throat should be wider than the collar but narrower than the shoulder. Peg clearance is per side. Export individual parts, not the assembly.

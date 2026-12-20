@@ -9,10 +9,6 @@ A plate with a grid of recesses, each holding a magnet in its centre with the po
 
 The default `sizes` list (`[50, 40, 32, 28.5, 25]`) is laid out in a roughly square grid; set `columns` for a fixed layout.
 
-All parameters are grouped into OpenSCAD Customizer sections (`[1. Pocket sizes]` … `[5. Plate]`) at the top of `circle_magnet_template.scad`.
+## Revisions
 
-## Export
-
-```sh
-openscad -o circle_magnet_template.stl circle_magnet_template.scad
-```
+Use SolidCraft for all revisions and exports. Keep the legacy source as a reference. Use the original pocket sizes and plate dimensions as references.

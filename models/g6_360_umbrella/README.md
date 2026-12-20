@@ -28,10 +28,6 @@ Parametric rain shield / umbrella for a surface-mounted Ubiquiti UniFi G6 Pro 36
 3. Screw the umbrella to the underside of the deck (using the 4 countersunk holes and/or longer wood screws through the stock Ubiquiti mounting plate and radial slots).
 4. Twist-lock the G6 Pro 360 onto its stock mounting plate.
 
-## Export
+## Revisions
 
-```sh
-openscad -o g6_360_umbrella.stl g6_360_umbrella.scad
-```
-
-Set `show_camera_preview = true` or `show_cross_section = true` in OpenSCAD to inspect camera fit and 180 deg FOV clearance before exporting (leave both `false` for STL export).
+Use SolidCraft for all revisions and exports. Keep the legacy source as a reference. Check camera fit and 180° field-of-view clearance before exporting. Exclude preview geometry from the STL.

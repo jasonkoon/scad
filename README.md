@@ -1,10 +1,10 @@
 # scad
 
-A collection of parametric [OpenSCAD](https://openscad.org/) models for 3D printing.
+A collection of parametric models for 3D printing. Always use SolidCraft for new designs and revisions.
 
 ## Layout
 
-Each model lives in its own folder under `models/`, with its `.scad` (or SolidCraft `.sc`) source and a README describing the part and its parameters.
+Each model lives in its own folder under `models/`, with its SolidCraft `.sc` source and a README describing the part and its parameters. Older models may contain legacy OpenSCAD `.scad` files.
 
 | Model | Description |
 | --- | --- |
@@ -17,8 +17,4 @@ Each model lives in its own folder under `models/`, with its `.scad` (or SolidCr
 
 ## Usage
 
-Open a `.scad` file in OpenSCAD, or export from the command line:
-
-```sh
-openscad -o out.stl models/<name>/<name>.scad
-```
+Open the `.sc` file in SolidCraft to adjust parameters, inspect the model, and export printable parts. For legacy models, preserve the original `.scad` file and build revisions in SolidCraft.

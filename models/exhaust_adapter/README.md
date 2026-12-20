@@ -8,10 +8,6 @@ Adapter between an exhaust hose and a fan duct. All units are mm.
 
 The part is a single revolved cross-section (`rotate_extrude`), so the STL is manifold. The hose end is at z=0 and the fan end at the top.
 
-Adjust the parameters at the top of `exhaust_adapter.scad` (`hose_end_od`, `fan_duct_od`, `fan_clearance`, `wall`, lengths) to fit other hoses or ducts.
+## Revisions
 
-## Export
-
-```sh
-openscad -o exhaust_adapter.stl exhaust_adapter.scad
-```
+Use SolidCraft for all revisions and exports. Keep the legacy source as a reference. Match the hose and duct diameters, clearance, wall thickness, and lengths to your fittings.
