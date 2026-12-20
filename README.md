@@ -8,6 +8,7 @@ Each model lives in its own folder under `models/`, with its `.scad` (or SolidCr
 
 | Model | Description |
 | --- | --- |
+| [frother_stand](models/frother_stand) | Upright milk frother stand with removable drip tray and charging cable guide |
 | [circle_magnet_template](models/circle_magnet_template) | Plate with magnet recesses and engraved size labels |
 | [exhaust_adapter](models/exhaust_adapter) | Exhaust hose to fan duct adapter |
 | [base_filler](models/base_filler) | Ring filling the gap between 65 mm and 95 mm openings |
