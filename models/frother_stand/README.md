@@ -10,4 +10,4 @@
 
 ## Revisions
 
-Use SolidCraft for all revisions and exports. Keep the legacy source as a reference. The throat should be wider than the collar but narrower than the shoulder. Peg clearance is per side. Export individual parts, not the assembly.
+Open [frother_stand.sc](frother_stand.sc) in SolidCraft. Adjust `FootW`, `SeatZ`, `Grip`, `Throat`, `Gap` (peg clearance per side), and `Dish` in mm. The throat should be wider than the collar but narrower than the shoulder. Export each body separately and drop each flat bottom to the print bed in the slicer.
